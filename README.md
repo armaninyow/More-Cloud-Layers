@@ -19,6 +19,20 @@ If you encounter bugs or wish to contribute:
 <details>
   <summary></summary>
   
+### 2.2.0—26.x
+* Added support for Minecraft 26.3
+* Updated Fabric Loader to 0.19.5 (required for 26.3)
+* Added an Off option to Speed Mode and Size Mode, now the default, so extra layers match the vanilla cloud's speed and size
+* Added a Layer Gap setting to control the spacing between cloud layers
+* Added a Hide Vanilla Clouds option that removes the vanilla cloud layer
+* Added a Layer 1 Takes Over Vanilla option that moves the first extra layer down to the hidden vanilla layer's height
+* Added Thickness Mode and a Cloud Thickness slider for the extra layers
+* Added Bumps with Bump Coverage and Bump Thickness sliders for lumpy, cumulus-style clouds
+* Updated the Random Transparency range from 75-100% to 25-100%
+* Replaced Layer Culling patterns with a Layer Coverage slider that randomly thins each layer differently
+* Fixed translucent layers looking solid when viewed from below
+* Fixed missing side walls on the edges of culled areas
+* Updated layer rendering to match the new cloud renderer in 26.3
 ### 2.1.0—26.x
 * Added support for Minecraft 26.2
 ### 2.0.0—26.x
